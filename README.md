@@ -15,3 +15,13 @@ End-to-end loan portfolio risk reporting, executive documentation, prompt engine
 ```bash
 pip install -r requirements.txt
 python automation/risk_alert.py path/to/loans_clean.csv outputs
+```
+
+## Dataset Setup for Automation
+
+`loans_clean.csv` (100.86 MB) is excluded from GitHub due to the 100 MB file size limit (`GH001`) and data governance rules. Place your local copy inside the `automation/` folder before running the pipeline:
+
+1. Copy `loans_clean.csv` into `automation/loans_clean.csv`.
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
