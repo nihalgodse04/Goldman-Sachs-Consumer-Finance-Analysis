@@ -1,0 +1,59 @@
+=== HIGH-RISK LOAN WATCHLIST SUMMARY ===
+Source File: loans_clean.csv
+Total Flagged Loans: 5,943
+Total Amount at Risk: $113,082,600.00
+
+--- Top 10 States by Amount at Risk ---
+       loan_count amount_at_risk
+state                           
+CA            770    $14,598,025
+TX            505     $9,909,350
+NY            535     $9,745,525
+FL            488     $8,941,800
+NJ            207     $4,303,550
+IL            205     $3,950,825
+GA            184     $3,710,950
+NC            195     $3,500,400
+OH            173     $3,456,375
+PA            184     $3,307,150
+
+--- Breakdown by Grade ---
+       loan_count amount_at_risk
+grade                           
+E            2174    $44,779,800
+F             810    $18,262,800
+C            1033    $16,778,000
+D             799    $13,810,000
+B             651     $9,833,850
+G             301     $6,903,625
+A             175     $2,714,525
+
+--- Breakdown by Loan Status ---
+                    loan_count amount_at_risk
+loan_status                                  
+Late (31-120 days)        3174    $52,846,975
+Current                   1473    $32,138,350
+Fully Paid                 696    $15,097,850
+Charged Off                536    $11,587,875
+In Grace Period             45     $1,035,600
+Late (16-30 days)           16       $319,075
+Default                      3        $56,875
+
+=== READY-TO-PASTE LLM ALERT PROMPT ===
+You are a senior loan operations analyst. Using ONLY the aggregated watchlist totals below,
+write a concise 120-word weekly delinquency alert for loan officers with 3 prioritized actions.
+Do not invent borrower details or recovery figures.
+Total Flagged Loans: 5,943 | Total Amount at Risk: $113,082,600
+Top States:
+       loan_count amount_at_risk
+state                           
+CA            770    $14,598,025
+TX            505     $9,909,350
+NY            535     $9,745,525
+FL            488     $8,941,800
+NJ            207     $4,303,550
+IL            205     $3,950,825
+GA            184     $3,710,950
+NC            195     $3,500,400
+OH            173     $3,456,375
+PA            184     $3,307,150
