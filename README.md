@@ -117,6 +117,7 @@ Goldman-Sachs-Consumer-Finance-Analysis/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── gs-python-eda.ipynb
 ├── automation/
 │   └── risk_alert.py
 ├── dashboards/
